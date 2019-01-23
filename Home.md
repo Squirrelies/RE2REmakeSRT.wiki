@@ -1,0 +1,1 @@
+Welcome to the Resident Evil 2 (2019) Speed Run Tool (SRT) wiki!
